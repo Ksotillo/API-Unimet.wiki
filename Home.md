@@ -20,7 +20,7 @@ Se obtiene un arreglo de objetos en formato JSON como se muestra a continuación
 
 ## Obtener un estudiante por ID (Número de carnet)
 
-La ruta `/students/:id` permite obtener los siguientes datos del carnet del estudiante especificado por parametros:
+La ruta `/students/:id` permite obtener los siguientes datos del estudiante especificado por parametros:
 
 *  nombre
 *  apellido
@@ -173,7 +173,7 @@ Se obtiene un arreglo de objetos en formato JSON como se muestra a continuación
 
 ## Obtener un estudiante graduado por ID (Número de carnet)
 
-La ruta `/graduates/:id` permite obtener los siguientes datos del carnet del estudiante graduado especificado por parametros:
+La ruta `/graduates/:id` permite obtener los siguientes datos del estudiante graduado especificado por parametros:
 
 *  nombre
 *  apellido
@@ -195,17 +195,51 @@ Si se especifica un id que no es de numeros enteros se muestra el siguiente erro
 
 ![Error mostrado cuando el ID especificado no corresponde a numeros enteros](https://i.ibb.co/VqMRxKh/image.png)
 
-## Obtener todos las empresas registradas
+## Obtener todos las compañías registradas
 
 La ruta `/companies` permite obtener los siguientes datos de todos los compañías registradas en la base de datos:
 
-*  nombre
-*  apellido
-*  cedula
-*  numero_carnet 
-*  fecha_nacimiento
-*  nacionalidad
-*  email
+* nombre
+* rif
+* descripcion
+* numero_empleados 
+* url
+* telefono
+* email
 
 Se obtiene un arreglo de objetos en formato JSON como se muestra a continuación:
-![Obtener todos los estudiantes](https://i.ibb.co/pWgRWzQ/image.png)
+![Obtener todas las compañías](https://i.ibb.co/nfQnGRZ/image.png)
+
+## Obtener una compañía por RIF 
+
+La ruta `/companies/:rif` permite obtener los siguientes datos de la compañía especificada por parametros:
+
+* nombre
+* rif
+* descripcion
+* numero_empleados 
+* url
+* telefono
+* email
+
+Se obtiene un objeto en formato JSON como se muestra a continuación:
+
+![Obtener una compañía en especifico](https://i.ibb.co/4SwnNqV/image.png)
+
+Si no existe un estudiante graduado con ese número de carnet se muestra el siguiente error:
+
+![Error mostrado cuando no se encuentra un estudiante con el ID especificado](https://i.ibb.co/vdZWxXz/image.png)
+
+Si se especifica un id que no es de numeros enteros se muestra el siguiente error:
+
+![Error mostrado cuando el ID especificado no corresponde a numeros enteros](https://i.ibb.co/VqMRxKh/image.png)
+
+## Obtener todos las carreras
+
+La ruta `/careers` permite obtener los siguientes datos de todos las carreras registradas en la base de datos:
+
+*  id
+*  nombre
+
+Se obtiene un arreglo de objetos en formato JSON como se muestra a continuación:
+![Obtener todos los estudiantes](https://i.ibb.co/jgrkxQv/image.png)
